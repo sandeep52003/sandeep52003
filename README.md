@@ -30,8 +30,8 @@ I’m an engineering graduate building practical software with **Python, FastAPI
 |---|---|
 | Programming | Python, C, C++, SQL |
 | Backend | FastAPI, REST APIs, Pydantic |
-| Databases | SQLite, MySQL, SQLAlchemy |
-| Testing & tools | pytest, Git, GitHub, VS Code |
+| Databases | SQLite, MySQL, SQLAlchemy, PostgreSQL (Neon) |
+| Testing & tools | pytest, Git, GitHub, VS Code, Vercel |
 | Frontend fundamentals | HTML, CSS, JavaScript |
 | Academic IoT project | ESP8266, DHT11, LDR, Blynk |
 
@@ -40,18 +40,18 @@ I’m an engineering graduate building practical software with **Python, FastAPI
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3>🔗 Linklet — URL Shortener</h3>
+      <p>A deployed URL-shortening web application and REST API for creating short links, custom aliases, expiry dates, redirects, and click analytics.</p>
+      <p><strong>Stack:</strong> Python · FastAPI · SQLAlchemy · Neon PostgreSQL · JavaScript · CSS · Vercel</p>
+      <p>• Responsive web interface with link creation and copy actions<br>• Custom short codes and optional link expiry<br>• Redirects, click tracking, and link statistics<br>• Persistent PostgreSQL storage</p>
+      <a href="https://github.com/sandeep52003/URL-Shortener-REST-API">Source code</a> · <a href="https://linklet-url-shortener-sandy-b84a.vercel.app/">Live demo</a>
+    </td>
+    <td width="50%" valign="top">
       <h3>💼 Pocket CTC 2.0</h3>
       <p>Pan-India CTC-to-in-hand salary estimator with configurable payroll rules and city-based expense planning.</p>
       <p><strong>Stack:</strong> Python · FastAPI · Pydantic · YAML · JavaScript</p>
       <p>• Salary and tax estimation<br>• State and city selection<br>• API endpoints and automated tests</p>
       <a href="https://github.com/sandeep52003/pocket-CTC">Source code</a> · <a href="https://pocket-ctc-7vzi-nine.vercel.app/">Live demo</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔗 URL Shortener REST API</h3>
-      <p>API for creating short links, redirecting users, managing aliases, and tracking clicks.</p>
-      <p><strong>Stack:</strong> Python · FastAPI · SQLAlchemy · SQLite</p>
-      <p>• Custom aliases and expiry<br>• Redirect and click statistics<br>• Swagger API documentation</p>
-      <a href="https://github.com/sandeep52003/URL-Shortener-REST-API">Source code</a>
     </td>
   </tr>
   <tr>
