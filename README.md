@@ -10,7 +10,7 @@
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sandeep-y-g-329748241/)
 [![Email](https://img.shields.io/badge/EMAIL-B91C1C?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sandeepsandy52003@gmail.com)
 
-**Mysuru, Karnataka, India** · Open to entry-level Python / Backend / Software Developer roles
+**Bengaluru, Karnataka, India** · Open to entry-level Python / Backend / Software Developer roles
 
 </div>
 
