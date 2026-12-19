@@ -1,112 +1,88 @@
 <!-- Sandeep Y G | GitHub Profile README -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=190&section=header&text=Sandeep%20Y%20G&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Python%20Backend%20Developer%20%7C%20Problem%20Solver%20%7C%20Builder&descAlignY=60&descSize=16" width="100%" alt="Sandeep Y G profile banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,45:1D4ED8,100:06B6D4&height=190&section=header&text=Sandeep%20Y%20G&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Python%20Backend%20Development%20%7C%20REST%20APIs%20%7C%20SQL&descAlignY=60&descSize=15" width="100%" alt="Sandeep Y G — Python backend development" />
 </div>
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-website-2-olive.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-website-2-olive.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sandeep-y-g-329748241/)
-[![Email](https://img.shields.io/badge/EMAIL-DC2626?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sandeepsandy52003@gmail.com)
-[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sandeep52003)
+[![Email](https://img.shields.io/badge/EMAIL-B91C1C?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sandeepsandy52003@gmail.com)
 
-📍 Mysuru, Karnataka, India &nbsp; • &nbsp; **Open to entry-level software development opportunities**
+**Mysuru, Karnataka, India** · Open to entry-level Python / Backend / Software Developer roles
 
 </div>
 
 ---
 
-## `01 / ABOUT`
+## 01 — About
 
-I'm an engineering graduate focused on **Python backend development**. I build practical applications that connect APIs, databases, business rules, and user-facing interfaces.
+I’m an engineering graduate building practical software with **Python, FastAPI, REST APIs, and SQL**. I’m focused on backend fundamentals: designing endpoints, validating data, working with databases, and testing application behaviour.
 
-My current focus is strengthening backend fundamentals through hands-on projects — writing clean Python, building REST APIs, handling data persistence, and testing application behaviour.
+- **Current focus:** Python backend development and API design
+- **Interested in:** Backend engineering, databases, and software development
+- **Career goal:** Entry-level Python Developer / Backend Developer / Software Developer
 
-- **Currently building:** Python and FastAPI applications
-- **Core interests:** Backend engineering, REST API design, SQL, and problem-solving
-- **Looking for:** Entry-level Python Developer / Backend Developer / Software Developer roles
-
-## `02 / TECH TOOLKIT`
+## 02 — Technical toolkit
 
 | Area | Technologies |
 |---|---|
-| **Programming** | Python, C, C++, SQL |
-| **Backend** | FastAPI, REST APIs, Pydantic |
-| **Databases** | MySQL, SQLite, SQLAlchemy |
-| **Frontend basics** | HTML, CSS, JavaScript |
-| **Tools** | Git, GitHub, VS Code, pytest |
-| **IoT project work** | ESP8266, Arduino, DHT11, Blynk |
+| Programming | Python, C, C++, SQL |
+| Backend | FastAPI, REST APIs, Pydantic |
+| Databases | SQLite, MySQL, SQLAlchemy |
+| Testing & tools | pytest, Git, GitHub, VS Code |
+| Frontend fundamentals | HTML, CSS, JavaScript |
+| Academic IoT project | ESP8266, DHT11, LDR, Blynk |
 
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-
-</div>
-
-## `03 / SELECTED PROJECTS`
+## 03 — Selected projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>💼 Pocket CTC 2.0</h3>
-      <p>A Pan-India CTC-to-in-hand salary estimator with tax calculations and city-based living expense planning.</p>
-      <p><strong>Built with:</strong><br>Python · FastAPI · Pydantic · YAML · JavaScript</p>
-      <p>• Configurable FY 2026–27 new-regime tax rules<br>• Salary breakdown and estimated take-home pay<br>• City selection and expense planning</p>
-      <a href="https://github.com/sandeep52003/pocket-CTC"><img src="https://img.shields.io/badge/VIEW_CODE-1D4ED8?style=for-the-badge&logo=github&logoColor=white" /></a>
-      <a href="https://pocket-ctc-7vzi-nine.vercel.app/"><img src="https://img.shields.io/badge/ LIVE_DEMO-0F766E?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+      <p>Pan-India CTC-to-in-hand salary estimator with configurable payroll rules and city-based expense planning.</p>
+      <p><strong>Stack:</strong> Python · FastAPI · Pydantic · YAML · JavaScript</p>
+      <p>• Salary and tax estimation<br>• State and city selection<br>• API endpoints and automated tests</p>
+      <a href="https://github.com/sandeep52003/pocket-CTC">Source code</a> · <a href="https://pocket-ctc-7vzi-nine.vercel.app/">Live demo</a>
     </td>
     <td width="50%" valign="top">
       <h3>🔗 URL Shortener REST API</h3>
-      <p>A backend service to create, redirect, and manage short URLs with custom aliases and click analytics.</p>
-      <p><strong>Built with:</strong><br>Python · FastAPI · SQLAlchemy · SQLite</p>
-      <p>• Custom aliases and expiry settings<br>• Redirects and click tracking<br>• API documentation and pytest tests</p>
-      <a href="https://github.com/sandeep52003/URL-Shortener-REST-API"><img src="https://img.shields.io/badge/VIEW_CODE-1D4ED8?style=for-the-badge&logo=github&logoColor=white" /></a>
+      <p>API for creating short links, redirecting users, managing aliases, and tracking clicks.</p>
+      <p><strong>Stack:</strong> Python · FastAPI · SQLAlchemy · SQLite</p>
+      <p>• Custom aliases and expiry<br>• Redirect and click statistics<br>• Swagger API documentation</p>
+      <a href="https://github.com/sandeep52003/URL-Shortener-REST-API">Source code</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🌱 Hydroponics IoT Farming</h3>
-      <p>A team-built academic prototype for monitoring and controlling a hydroponics setup using an ESP8266.</p>
-      <p><strong>Built with:</strong><br>ESP8266 · DHT11 · LDR · Relays · Blynk</p>
-      <p>• Environmental monitoring<br>• Automated fan, grow-light, and pump control<br>• Project presentation and implementation</p>
-      <a href="https://github.com/sandeep52003/Hydroponics-IoT-Based-Farming"><img src="https://img.shields.io/badge/VIEW_CODE-1D4ED8?style=for-the-badge&logo=github&logoColor=white" /></a>
+      <h3>🌱 IoT Hydroponics Prototype</h3>
+      <p>Team-built academic prototype for monitoring environmental conditions and controlling hydroponics equipment.</p>
+      <p><strong>Stack:</strong> ESP8266 · DHT11 · LDR · Relays · Blynk</p>
+      <p>• Sensor monitoring and LCD display<br>• Grow-light, fan, and pump control<br>• Final-year team project</p>
+      <a href="https://github.com/sandeep52003/Hydroponics-IoT-Based-Farming">Source code and project details</a>
     </td>
     <td width="50%" valign="top">
-      <h3>🌐 Portfolio Website</h3>
-      <p>A personal website showcasing my background, technical interests, and project work.</p>
-      <p><strong>Live site:</strong><br><a href="https://portfolio-website-2-olive.vercel.app/">portfolio-website-2-olive.vercel.app</a></p>
-      <a href="https://github.com/sandeep52003/Portfolio-Website-2"><img src="https://img.shields.io/badge/VIEW_CODE-1D4ED8?style=for-the-badge&logo=github&logoColor=white" /></a>
+      <h3>🌧️ Rainfall Prediction — Learning Project</h3>
+      <p>Exploration of a Random Forest classifier and FastAPI interface for rainfall/no-rainfall classification.</p>
+      <p><strong>Stack:</strong> Python · scikit-learn · FastAPI</p>
+      <p><strong>Limitation:</strong> The current training script uses synthetic/random data. It is a demonstration, not a validated weather forecasting model.</p>
+      <a href="https://github.com/sandeep52003/rainfall_prediction-GreenAI">Source code and limitations</a>
     </td>
   </tr>
 </table>
 
-## `04 / GITHUB ACTIVITY`
+## 04 — Learning and practice
+
+[Python course assignments](https://github.com/sandeep52003/Tutedude-Python-Assignments) · [GreenAI workshop materials](https://github.com/sandeep52003/GreenAIWorkshop)
+
+## 05 — Connect
+
+I’m interested in entry-level opportunities where I can contribute, learn from experienced developers, and build reliable backend applications.
+
+**[Portfolio](https://portfolio-website-2-olive.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/sandeep-y-g-329748241/) · [Email](mailto:sandeepsandy52003@gmail.com)**
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sandeep52003&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub profile statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sandeep52003&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
-</div>
-
----
-
-## `05 / LET'S CONNECT`
-
-I'm interested in connecting with recruiters, developers, and teams working on Python/backend applications.
-
-<div align="center">
-
-**[Portfolio](https://portfolio-website-2-olive.vercel.app/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/sandeep-y-g-329748241/) &nbsp; · &nbsp; [Email](mailto:sandeepsandy52003@gmail.com)**
-
-<sub>Build. Learn. Improve. Repeat.</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=90&section=footer" width="100%" alt="" />
-
+  <sub>Build with purpose. Learn continuously. Improve through practice.</sub>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,45:1D4ED8,100:06B6D4&height=85&section=footer" width="100%" alt="" />
 </div>
